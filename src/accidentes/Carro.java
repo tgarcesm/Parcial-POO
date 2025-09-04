@@ -7,7 +7,7 @@ import java.util.Objects;
 public class Carro {
     private String placa;
     private String modelo;
-    private int anioLanzamiento;
+    private int anoLanzamiento;
 
     // Relaciones
     private Marca marca;                              // 1
@@ -19,11 +19,11 @@ public class Carro {
         this.duenos = new ArrayList<>();
     }
 
-    public Carro(String placa, String modelo, int anioLanzamiento) {
+    public Carro(String placa, String modelo, int anoLanzamiento) {
         this();
         this.placa = placa;
         this.modelo = modelo;
-        this.anioLanzamiento = anioLanzamiento;
+        this.anoLanzamiento = anoLanzamiento;
     }
 
     // Getters/Setters básicos
@@ -33,8 +33,8 @@ public class Carro {
     public String getModelo() { return modelo; }
     public void setModelo(String modelo) { this.modelo = modelo; }
 
-    public int getAnioLanzamiento() { return anioLanzamiento; }
-    public void setAnioLanzamiento(int anioLanzamiento) { this.anioLanzamiento = anioLanzamiento; }
+    public int getAnoLanzamiento() { return anoLanzamiento; }
+    public void setAnoLanzamiento(int anoLanzamiento) { this.anoLanzamiento = anoLanzamiento; }
 
     public Marca getMarca() { return marca; }
     public void setMarca(Marca marca) {
@@ -100,7 +100,7 @@ public class Carro {
 
     @Override
     public String toString() {
-        return "Carro{placa='" + placa + "', modelo='" + modelo + "', anio=" + anioLanzamiento + "}";
+        return "Carro{placa='" + placa + "', modelo='" + modelo + "', ano=" + anoLanzamiento + "}";
     }
 
     @Override
